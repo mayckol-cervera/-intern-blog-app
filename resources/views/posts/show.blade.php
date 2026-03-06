@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Single Post</title>
+</head>
+<body>
+
+<h1>{{ $post['title'] }}</h1>
+
+<p>{{ $post['content'] }}</p>
+
+<a href="/posts">Back to Posts</a>
+
+</body>
+</html>
